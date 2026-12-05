@@ -15,6 +15,15 @@ implementation details the manual leaves open. It is therefore not a
 clean-room implementation, and the comparison points are recorded in the
 source as line references so that the checking is visible.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [What it does](#what-it-does)
+- **Getting started** · [Install](#install)
+- **Evidence and limitations** · [How far it has been checked](#how-far-it-has-been-checked) · [Tests](#tests)
+- **License and citation** · [Citing](#citing) · [Licence](#licence)
+<!-- readme-navigation:end -->
+
 ```python
 from slabx.core.plume import run_dispersion
 from slabx.core.source import EvaporatingPool
